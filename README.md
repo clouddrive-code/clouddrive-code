@@ -25,6 +25,19 @@ Telegram customer-service and scheduled-messaging bot on Cloudflare Workers + D1
 
 - 📦 Download / 下载: [Releases](https://github.com/clouddrive-code/tg-auto-bot/releases) (single-file Worker + Pages ZIP)
 
+### 🌌 [our-starry-sky](https://github.com/clouddrive-code/our-starry-sky)
+Auto-updating public-domain space site — NASA imagery, live ISS tracking, moon phases & meteor showers. Single file, zero backend.
+自动更新的公共领域太空影像站：NASA 影像、实时空间站轨道、月相与流星雨。单文件、零后端。
+
+### 🎬 [public-domain-cinema](https://github.com/clouddrive-code/public-domain-cinema)
+An ever-open public-domain cinema — Nosferatu, Metropolis & classic films auto-synced from Internet Archive.
+永不落幕的公共领域电影院：诺斯费拉图、大都会等公版经典，自动同步 Internet Archive。
+- 🌐 Live demo / 在线演示: https://videos.loc.cc/
+
+### 🌍 [world-pulse](https://github.com/clouddrive-code/world-pulse)
+Weather, exchange rates, earthquakes, encyclopedia & world clocks in a single-file live dashboard on open data.
+世界脉动：天气、汇率、地震、百科与世界时间的公开数据仪表盘，单文件零后端。
+
 ## Tech Stack / 技术栈
 
 `JavaScript` · `Cloudflare Workers` · `Cloudflare Pages` · `D1` · `R2` · `Telegram Bot API` · `GitHub Actions`
