@@ -6,6 +6,11 @@ I build lightweight, serverless tools on **Cloudflare Workers & Pages** — no s
 
 ## Featured Projects
 
+### 📬 [outlook-mail-hub](https://github.com/clouddrive-code/outlook-mail-hub)
+Outlook Mail Hub email management system — bulk Outlook / Microsoft mailbox management on Cloudflare Workers & Pages, with a mail workbench, verification-code radar, share links, token rotation and multi-user support.
+
+- 📦 Download: [Releases](https://github.com/clouddrive-code/outlook-mail-hub/releases) (single-file Worker + Pages ZIP)
+
 ### 📝 [cloudflare-pages-blog](https://github.com/clouddrive-code/cloudflare-pages-blog)
 Single-admin personal blog for Cloudflare Pages + D1 — Markdown publishing, 10 bundled themes, guestbook, RSS/sitemap, optional R2 media storage and Workers AI translation. Automatic Pages release packaging included.
 
