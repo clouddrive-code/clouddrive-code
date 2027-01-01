@@ -6,6 +6,8 @@ I build self-hosted tools and single-file web apps on Cloudflare — Workers, Pa
 
 - **[Outlook Mail Hub](https://github.com/clouddrive-code/outlook-mail-hub)** — Self-hosted Outlook mailbox console: bulk account management, Microsoft Graph mail reading, login-free verification-code links, automatic token rotation.
 - **[星云霸业 · 星海觉醒](https://github.com/clouddrive-code/xingyun-baye)** — Real-time space arena web game on Pages + Workers + Durable Objects. [Play online](https://xingyun-baye.pages.dev/)
+- **[星穹灵界 · Starbound Spirit Realm](https://github.com/clouddrive-code/xingqiong-lingjie)** — Creature-collecting formation battler: 1200 evolution chains, 3739 forms, 18 regions, bilingual. [Play online](https://xingqiong-lingjie.pages.dev/)
+- **[洪荒万灵谱](https://github.com/clouddrive-code/hong-huang-wan-ling-pu)** — Honghuang sandbox life-sim: cultivate, marry, raise a family and run a sect in a living mythological world (408 stories, 1137 named NPCs). [Play online](https://hong-huang-wan-ling-pu.pages.dev/)
 - **[cloudflare-pages-blog](https://github.com/clouddrive-code/cloudflare-pages-blog)** — Single-admin personal blog for Pages + D1: Markdown, 10 themes, guestbook, Workers AI translation.
 - **[single-file-tools](https://github.com/clouddrive-code/single-file-tools)** — 15 handy single-file web tools, zero dependencies, zero backend.
 - **[brand-site-templates](https://github.com/clouddrive-code/brand-site-templates)** — 15 polished brand-site templates, deploy free on Pages.
